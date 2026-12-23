@@ -3,8 +3,10 @@
 A live crypto market dashboard: Bitcoin candlesticks and trending coins on the
 home page, a paginated table of every coin by market cap, and a detail page per
 coin with a price header, a candlestick chart across six time ranges, and
-a currency converter. Built to practise server-first data fetching in Next.js
-against a rate-limited third-party API.
+a currency converter. I built it by
+following JavaScript Mastery's
+[CoinPulse tutorial](https://github.com/adrianhajdin/coinpulse), to practise
+server-first data fetching in Next.js against a rate-limited third-party API.
 
 **Live:** [coinpulse-cyan.vercel.app](https://coinpulse-cyan.vercel.app)
 
